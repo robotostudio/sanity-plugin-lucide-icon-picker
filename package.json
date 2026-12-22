@@ -1,14 +1,15 @@
 {
   "name": "@robotostudio/sanity-plugin-lucide-icon-picker",
   "version": "1.0.2",
-  "description": "Pick and preview Lucide icons in Sanity Studio v6",
+  "description": "Pick and preview Lucide icons in Sanity Studio v6 and v7",
   "keywords": [
     "icons",
     "lucide",
     "lucide-icons",
     "sanity",
     "sanity-plugin",
-    "sanity-studio"
+    "sanity-studio",
+    "sanity-studio-plugin"
   ],
   "homepage": "https://github.com/robotostudio/sanity-plugin-lucide-icon-picker#readme",
   "bugs": {
@@ -57,28 +58,28 @@
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
-    "@sanity/pkg-utils": "^12.3.0",
-    "@sanity/plugin-kit": "^10.0.8",
+    "@sanity/pkg-utils": "^14.3.6",
+    "@sanity/plugin-kit": "^12.2.0",
     "@types/node": "^26.3.0",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.5",
-    "oxc-transform-react": "^0.145.0",
-    "oxfmt": "^0.63.0",
-    "oxlint": "^1.80.0",
-    "oxlint-tsgolint": "^7.0.2001",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "sanity": "^6.10.1",
-    "styled-components": "^6.5.3",
-    "typescript": "^7.0.2"
+    "oxc-transform-react": "^0.156.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
-    "react": "^19.2",
-    "sanity": "^6"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {

@@ -1,6 +1,6 @@
 # @robotostudio/sanity-plugin-lucide-icon-picker
 
-Pick and preview [Lucide](https://lucide.dev) icons in Sanity Studio v6. Every icon your
+Pick and preview [Lucide](https://lucide.dev) icons in Sanity Studio v6 and v7. Every icon your
 installed `lucide-react` ships — over 2,000 of them — searchable, with each glyph loaded on
 demand rather than bundled into the Studio.
 
@@ -10,7 +10,7 @@ demand rather than bundled into the Studio.
 pnpm add @robotostudio/sanity-plugin-lucide-icon-picker
 ```
 
-Requires Sanity Studio v6, React 19.2+, and Node 20.19+ / 22.12+.
+Requires Sanity Studio 6.27+ or v7, React 19.2.2+, and Node 22.12+.
 
 ## Usage
 
